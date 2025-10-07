@@ -2,7 +2,7 @@ import axios from "axios";
 
 // Create a clean axios instance with secure cookie-based authentication
 const axiosEnstance = axios.create({
-  baseURL: "http://localhost:3000/api",
+  baseURL: `${import.meta.env.VITE_BASE_URL}/api`,
   withCredentials: true, // Automatically include cookies in requests
   timeout: 10000, // 10 second timeout
   headers: {
